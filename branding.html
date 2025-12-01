@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic Marketing Pro Brand Guidelines</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind and custom fonts (proxies for Mona Sans & Satoshi) → 
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Core Brand Colors (Matching original React file)
+                        'brand-teal': '#28CCCD',
+                        'brand-navy': '#353B5B',
+                        'brand-highlight': '#6AFADF',
+                        'brand-cta': '#0FB6B7',
+                        'text-dark': '#1E1E1E',
+                    },
+                    fontFamily: {
+                        // Proxy for Mona Sans (Headings)
+                        'mona': ['"Plus Jakarta Sans"', 'sans-serif'],
+                        // Proxy for Satoshi (Body)
+                        'satoshi': ['Inter', 'sans-serif'],
+                        // Accent/Data Font
+                        'space': ['"Space Grotesk"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Import Google Fonts that approximate the premium fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500&family=Space+Grotesk:wght@400;600&display=swap');
+       
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F7F9FA;
+        }
+
+
+        /* Keyframes for the fade-in effect */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="min-h-screen bg-slate-50 text-slate-800 font-satoshi pb-20">
+
+
+        <!-- Navigation Header (Sticky Top) -->
+        <div class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-md">
+            <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <img
+                        src="Icon-Final-AgenticMarketingPro.jpg"
+                        alt="Logo Icon"
+                        class="h-8 w-8 rounded object-cover"
+                        onerror="this.onerror=null;this.src='https://placehold.co/40x40/353B5B/28CCCD?text=A';"
+                    />
+                    <span class="font-mona font-bold text-xl text-brand-navy">Brand Guidelines</span>
+                </div>
+                <div id="nav-tabs" class="flex gap-4 md:gap-6 text-sm font-medium text-slate-500 overflow-x-auto whitespace-nowrap">
+                    <button data-tab="overview" class="tab-button p-2 border-b-2 border-transparent hover:text-brand-teal transition-colors duration-200 text-brand-teal border-brand-teal">
+                        Overview
+                    </button>
+                    <button data-tab="logos" class="tab-button p-2 border-b-2 border-transparent hover:text-brand-teal transition-colors duration-200">
+                        Logos
+                    </button>
+                    <button data-tab="colors" class="tab-button p-2 border-b-2 border-transparent hover:text-brand-teal transition-colors duration-200">
+                        Colors
+                    </button>
+                    <button data-tab="typography" class="tab-button p-2 border-b-2 border-transparent hover:text-brand-teal transition-colors duration-200">
+                        Typography
+                    </button>
+                    <button data-tab="ui" class="tab-button p-2 border-b-2 border-transparent hover:text-brand-teal transition-colors duration-200">
+                        UI System
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+           
+            <!-- OVERVIEW SECTION -->
+            <section data-tab-content="overview" class="tab-content animate-fade-in">
+                <div class="bg-brand-navy rounded-3xl p-8 md:p-12 text-white mb-12 shadow-xl overflow-hidden relative">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-brand-teal rounded-full filter blur-[80px] opacity-20 transform translate-x-1/2 -translate-y-1/2"></div>
+                    <div class="relative z-10">
+                        <div class="flex flex-col md:flex-row items-center gap-8">
+                            <div class="bg-white/10 p-6 rounded-2xl backdrop-blur-sm border border-white/10">
+                                <img
+                                    src="AgenticMarketingPro-logo-final.png"
+                                    alt="Agentic Marketing Pro Logo"
+                                    class="h-16 md:h-20 w-auto"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/300x75/ffffff/353B5B?text=Agentic+Marketing+Pro';"
+                                />
+                            </div>
+                            <div>
+                                <h1 class="font-mona text-4xl md:text-5xl font-bold mb-4">Agentic Marketing Pro</h1>
+                                <p class="font-satoshi text-lg md:text-xl text-slate-300 max-w-2xl">
+                                    Professional. Tech-forward. Human-AI Hybrid.
+                                </p>
+                                <p class="mt-4 font-satoshi text-slate-400 max-w-2xl leading-relaxed text-sm md:text-base">
+                                    This design system unifies the brand identity across all digital touchpoints.
+                                    It combines the precision of artificial intelligence with the warmth of human creativity,
+                                    represented through a balance of vibrant teals, deep navies, and clean, modern typography.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Placeholder cards for main principles -->
+                    <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                        <div class="w-10 h-10 bg-brand-highlight/30 rounded-lg flex items-center justify-center text-brand-teal mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path></svg>
+                        </div>
+                        <h3 class="font-mona text-xl font-bold text-brand-navy mb-1">Modern Layouts</h3>
+                        <p class="font-satoshi text-slate-500 text-sm">Clean, spacious layouts that emphasize content and readability.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                        <div class="w-10 h-10 bg-slate-200 rounded-lg flex items-center justify-center text-brand-navy mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m-3-4h6m-6-4h6"></path></svg>
+                        </div>
+                        <h3 class="font-mona text-xl font-bold text-brand-navy mb-1">Clear Typography</h3>
+                        <p class="font-satoshi text-slate-500 text-sm">A hierarchy built on Mona Sans for impact and Satoshi for clarity.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                        <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center text-red-500 mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M16 7a2 2 0 012-2h2m0 0l-2 2m2-2l-2-2"></path></svg>
+                        </div>
+                        <h3 class="font-mona text-xl font-bold text-brand-navy mb-1">Strategic Color</h3>
+                        <p class="font-satoshi text-slate-500 text-sm">Colors used intentionally to guide user action and provide feedback.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- LOGOS SECTION -->
+            <section data-tab-content="logos" class="tab-content hidden">
+                <div class="text-center mb-12">
+                    <h2 class="font-mona text-4xl font-bold text-brand-navy mb-2">Logo Guidelines</h2>
+                    <p class="font-satoshi text-slate-500">Our logo is the most recognizable element of our brand. Consistent usage is key.</p>
+                </div>
+
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Primary Logo -->
+                    <div class="bg-white p-12 rounded-2xl border border-slate-200 flex flex-col items-center justify-center min-h-[400px]">
+                        <img
+                            src="AgenticMarketingPro-logo-final.png"
+                            alt="Primary Logo"
+                            class="w-full max-w-sm h-auto mb-8"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x150/ffffff/353B5B?text=Agentic+Marketing+Pro';"
+                        />
+                        <div class="text-center">
+                            <h3 class="font-mona text-lg font-bold text-brand-navy">Primary Wordmark</h3>
+                            <p class="font-satoshi text-sm text-slate-400 mt-1">Use on light backgrounds. Minimum width: 140px.</p>
+                        </div>
+                    </div>
+
+
+                    <!-- Icon / Symbol -->
+                    <div class="bg-brand-navy p-12 rounded-2xl border border-slate-700 flex flex-col items-center justify-center min-h-[400px]">
+                        <div class="bg-white/10 p-8 rounded-full backdrop-blur-md mb-8">
+                            <img
+                                src="Icon-Final-AgenticMarketingPro.jpg"
+                                alt="Icon Logo"
+                                class="w-32 h-32 rounded-full object-cover"
+                                onerror="this.onerror=null;this.src='https://placehold.co/128x128/28CCCD/353B5B?text=A';"
+                            />
+                        </div>
+                        <div class="text-center text-white">
+                            <h3 class="font-mona text-lg font-bold">Brand Symbol / Icon</h3>
+                            <p class="font-satoshi text-sm text-slate-300 mt-1">Use for avatars, favicons, or when space is limited.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- COLORS SECTION -->
+            <section data-tab-content="colors" class="tab-content hidden">
+                <div class="text-center mb-12">
+                    <h2 class="font-mona text-4xl font-bold text-brand-navy mb-2">Color Palette</h2>
+                    <p class="font-satoshi text-slate-500">The foundation of our visual identity. Click to copy HEX codes (simulated).</p>
+                </div>
+
+
+                <!-- Primary Colors -->
+                <div class="mb-12">
+                    <h3 class="font-mona text-2xl font-bold text-brand-navy mb-6 flex items-center gap-3">
+                        <span class="w-3 h-3 rounded-full bg-brand-teal"></span> Primary Brand Colors
+                    </h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                        <!-- Teal Bright -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#28CCCD]"></div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Teal Bright</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#28CCCD</p>
+                            </div>
+                        </div>
+                        <!-- Aqua Light -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#3CDECF]"></div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Aqua Light</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#3CDECF</p>
+                            </div>
+                        </div>
+                        <!-- Mint Glow -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#6AFADF]"></div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Mint Glow</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#6AFADF</p>
+                            </div>
+                        </div>
+                        <!-- Soft Mint -->
+                         <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#C0FEE9]"></div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Soft Mint</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#C0FEE9</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Dark/UI Colors -->
+                 <div class="mb-12">
+                    <h3 class="font-mona text-2xl font-bold text-brand-navy mb-6 flex items-center gap-3">
+                        <span class="w-3 h-3 rounded-full bg-brand-navy"></span> Text & Background Colors
+                    </h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                        <!-- Navy Charcoal -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-brand-navy text-white flex items-center justify-center">Primary Text</div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Navy Charcoal</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#353B5B</p>
+                            </div>
+                        </div>
+                        <!-- Background Light -->
+                         <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#F7F9FA] text-brand-navy flex items-center justify-center">Main Background</div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">BG Light</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#F7F9FA</p>
+                            </div>
+                        </div>
+                        <!-- Slate Blue -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#525C75] text-white flex items-center justify-center">Secondary Text</div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Slate Blue</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#525C75</p>
+                            </div>
+                        </div>
+                        <!-- Cool Gray -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#72778A] text-white flex items-center justify-center">Body Support</div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Cool Gray</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#72778A</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- System Colors -->
+                 <div class="mb-12">
+                    <h3 class="font-mona text-2xl font-bold text-brand-navy mb-6 flex items-center gap-3">
+                        <span class="w-3 h-3 rounded-full bg-[#3FBF72]"></span> System & Status Colors
+                    </h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                        <!-- Success -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#3FBF72] text-white flex items-center justify-center">Success</div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Success</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#3FBF72</p>
+                            </div>
+                        </div>
+                        <!-- Warning -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#FFB648] text-white flex items-center justify-center">Warning</div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Warning</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#FFB648</p>
+                            </div>
+                        </div>
+                        <!-- Error -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#E25555] text-white flex items-center justify-center">Error</div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Error</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#E25555</p>
+                            </div>
+                        </div>
+                        <!-- Info -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                            <div class="h-24 w-full bg-[#2F80ED] text-white flex items-center justify-center">Info</div>
+                            <div class="p-4">
+                                <p class="font-mona font-bold text-brand-navy text-lg">Info</p>
+                                <p class="font-mono text-sm text-slate-500 mt-2 bg-slate-50 p-1.5 rounded text-center border border-slate-100">#2F80ED</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- TYPOGRAPHY SECTION -->
+            <section data-tab-content="typography" class="tab-content hidden">
+                 <div class="text-center mb-12">
+                    <h2 class="font-mona text-4xl font-bold text-brand-navy mb-2">Typography System</h2>
+                    <p class="font-satoshi text-slate-500">
+                        A tri-font system: <span class="font-bold">Mona Sans</span> (proxy) for structure, <span class="font-bold">Satoshi</span> (proxy) for flow, and <span class="font-bold">Space Grotesk</span> for data.
+                    </p>
+                </div>
+
+
+                <!-- Font Showcase -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+                    <!-- Primary Font -->
+                    <div class="bg-white p-8 rounded-2xl border border-slate-200">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-xs font-bold tracking-widest text-brand-teal uppercase">Headings</span>
+                            <span class="text-xs text-slate-400">Mona Sans (Proxy)</span>
+                        </div>
+                        <div class="font-mona text-6xl text-brand-navy mb-4 font-bold">Aa</div>
+                        <p class="font-mona text-xl font-bold text-brand-navy mb-2">The quick brown fox</p>
+                    </div>
+
+
+                    <!-- Secondary Font -->
+                    <div class="bg-white p-8 rounded-2xl border border-slate-200">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-xs font-bold tracking-widest text-[#72778A] uppercase">Body</span>
+                            <span class="text-xs text-slate-400">Satoshi (Proxy)</span>
+                        </div>
+                        <div class="font-satoshi text-6xl text-brand-navy mb-4">Aa</div>
+                        <p class="font-satoshi text-lg text-brand-navy mb-2 leading-relaxed">
+                            The quick brown fox jumps over the lazy dog.
+                        </p>
+                    </div>
+
+
+                    <!-- Accent Font -->
+                    <div class="bg-white p-8 rounded-2xl border border-slate-200">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-xs font-bold tracking-widest text-brand-highlight uppercase">Data & Tech</span>
+                            <span class="text-xs text-slate-400">Space Grotesk</span>
+                        </div>
+                        <div class="font-space text-6xl text-brand-navy mb-4 font-semibold">100%</div>
+                        <p class="font-space text-xl text-brand-navy mb-2">
+                            1,234,567
+                        </p>
+                    </div>
+                </div>
+
+
+                <!-- Type Scale Table -->
+                <div class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-lg">
+                    <div class="px-8 py-6 border-b border-slate-100 bg-slate-50/50">
+                        <h3 class="font-mona text-xl font-bold text-brand-navy">Type Scale</h3>
+                    </div>
+                    <div class="divide-y divide-slate-100">
+                        <!-- Example Row 1: H1 -->
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 p-6 items-center">
+                            <div class="md:col-span-2">
+                                <span class="text-sm font-bold text-slate-400 uppercase tracking-wider">H1</span>
+                            </div>
+                            <div class="md:col-span-6 font-mona text-4xl md:text-5xl font-bold text-brand-navy">
+                                Agentic Marketing Pro
+                            </div>
+                            <div class="md:col-span-4 text-right md:text-left flex flex-col gap-1">
+                                <div class="text-xs font-bold text-brand-teal">Mona Sans</div>
+                                <div class="text-xs text-slate-500">Bold (700) • 54–64px</div>
+                            </div>
+                        </div>
+                         <!-- Example Row 2: Body Regular -->
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 p-6 items-center">
+                            <div class="md:col-span-2">
+                                <span class="text-sm font-bold text-slate-400 uppercase tracking-wider">Body Regular</span>
+                            </div>
+                            <div class="md:col-span-6 font-satoshi text-base text-brand-navy">
+                                Leverage our data models to automate personalized outreach.
+                            </div>
+                            <div class="md:col-span-4 text-right md:text-left flex flex-col gap-1">
+                                <div class="text-xs font-bold text-brand-teal">Satoshi</div>
+                                <div class="text-xs text-slate-500">Regular (400) • 16px</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- UI SYSTEM SECTION -->
+            <section data-tab-content="ui" class="tab-content hidden">
+                <div class="text-center mb-12">
+                    <h2 class="font-mona text-4xl font-bold text-brand-navy mb-2">UI Component System</h2>
+                    <p class="font-satoshi text-slate-500">Ready-to-use elements based on the extended color palette.</p>
+                </div>
+
+
+                <div class="space-y-10">
+                    <!-- Buttons -->
+                    <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-lg">
+                        <h3 class="font-mona text-xl font-bold text-brand-navy mb-8">Buttons</h3>
+                        <div class="flex flex-wrap items-center gap-6">
+                            <!-- Primary CTA -->
+                            <button class="bg-brand-cta hover:bg-[#0AA3A4] text-white px-6 py-3 rounded-lg font-mona font-semibold shadow-lg shadow-brand-cta/30 transition-all active:scale-[0.98]">
+                                Primary CTA Button
+                            </button>
+                            <!-- Secondary/Outline -->
+                            <button class="bg-transparent border-2 border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white px-6 py-3 rounded-lg font-mona font-semibold transition-all active:scale-[0.98]">
+                                Secondary Action
+                            </button>
+                            <!-- Ghost Link -->
+                            <button class="bg-transparent text-[#525C75] hover:text-brand-teal px-3 py-1 font-mona font-medium transition-all">
+                                Ghost Link
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <!-- Alerts & Cards -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Alert States -->
+                        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-lg">
+                            <h3 class="font-mona text-xl font-bold text-brand-navy mb-8">Alert States</h3>
+                            <div class="space-y-4">
+                                <div class="bg-[#3FBF72]/10 border border-[#3FBF72]/20 p-4 rounded-lg flex items-start gap-3">
+                                    <svg class="w-5 h-5 text-[#3FBF72] mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                    <div>
+                                        <h4 class="font-mona font-bold text-[#3FBF72] text-sm">Success Message</h4>
+                                        <p class="font-satoshi text-[#3FBF72]/80 text-sm">Action completed successfully.</p>
+                                    </div>
+                                </div>
+                                <div class="bg-[#E25555]/10 border border-[#E25555]/20 p-4 rounded-lg flex items-start gap-3">
+                                    <svg class="w-5 h-5 text-[#E25555] mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                    <div>
+                                        <h4 class="font-mona font-bold text-[#E25555] text-sm">Critical Error</h4>
+                                        <p class="font-satoshi text-[#E25555]/80 text-sm">Unable to save changes or process request.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Card Example -->
+                        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-lg flex items-center justify-center">
+                            <div class="bg-white rounded-xl shadow-lg border border-[#E3E6EA] p-6 w-full max-w-sm hover:shadow-xl transition-shadow cursor-pointer">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="w-10 h-10 rounded-full bg-[#C0FEE9] flex items-center justify-center text-brand-cta">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                                    </div>
+                                    <span class="font-space font-bold text-brand-navy text-xl">85%</span>
+                                </div>
+                                <h4 class="font-mona font-bold text-text-dark text-lg mb-2">Campaign Performance</h4>
+                                <p class="font-satoshi text-[#72778A] text-sm mb-4">
+                                    Analytics overview for the current active period.
+                                </p>
+                                <div class="w-full bg-[#EEF1F3] h-2 rounded-full overflow-hidden">
+                                    <div class="bg-brand-teal h-full w-[85%] rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+        </main>
+
+
+        <footer class="max-w-7xl mx-auto px-6 py-8 border-t border-slate-200 mt-12 text-center">
+            <p class="font-satoshi text-slate-400 text-sm">© <span id="current-year"></span> Agentic Marketing Pro. Template for Internal Use.</p>
+        </footer>
+    </div>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+            const currentYearSpan = document.getElementById('current-year');
+
+
+            // Set current year in the footer
+            currentYearSpan.textContent = new Date().getFullYear();
+
+
+            // Function to handle tab switching
+            function switchTab(targetTab) {
+                // Deactivate all buttons
+                tabButtons.forEach(button => {
+                    button.classList.remove('text-brand-teal', 'border-brand-teal');
+                    button.classList.add('border-transparent');
+                });
+
+
+                // Hide all content sections
+                tabContents.forEach(content => {
+                    content.classList.remove('animate-fade-in');
+                    content.classList.add('hidden');
+                });
+
+
+                // Activate the selected button
+                const activeBtn = document.querySelector(`[data-tab="${targetTab}"]`);
+                if (activeBtn) {
+                    activeBtn.classList.add('text-brand-teal', 'border-brand-teal');
+                    activeBtn.classList.remove('border-transparent');
+                }
+
+
+                // Show the selected content
+                const activeContent = document.querySelector(`[data-tab-content="${targetTab}"]`);
+                if (activeContent) {
+                    activeContent.classList.remove('hidden');
+                    // Re-trigger animation by removing and adding class (hacky, but works)
+                    void activeContent.offsetWidth;
+                    activeContent.classList.add('animate-fade-in');
+                }
+            }
+
+
+            // Add event listeners to all tab buttons
+            tabButtons.forEach(button => {
+                button.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetTab = button.getAttribute('data-tab');
+                    switchTab(targetTab);
+                });
+            });
+
+
+            // Initialize the default tab to 'overview'
+            switchTab('overview');
+        });
+    </script>
+</body>
+</html>
+
