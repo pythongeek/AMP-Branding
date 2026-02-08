@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic Marketing Pro | AI Automation Agency</title>
+    <meta name="description" content="Scale your business with intelligent AI agents. We automate lead generation, content marketing, and operations to increase profit margins.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            teal: '#28CCCD',
+                            navy: '#353B5B',
+                            mint: '#6AFADF',
+                            cta: '#0FB6B7',
+                            dark: '#0A1628',
+                            light: '#F7F9FA'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        body: ['"Inter"', 'sans-serif'],
+                        mono: ['"Space Grotesk"', 'monospace'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/home.css">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Agentic Marketing Pro",
+      "url": "https://agenticmarketingpro.com",
+      "logo": "https://agenticmarketingpro.com/assets/img/logo.png",
+      "sameAs": [
+        "https://www.linkedin.com/company/agenticmarketingpro",
+        "https://twitter.com/agenticmarketingpro"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-555-555-5555",
+        "contactType": "Sales"
+      }
+    }
+    </script>
+</head>
+<body class="font-body bg-brand-light text-brand-navy antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-gray-100" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 bg-brand-navy rounded-lg flex items-center justify-center text-brand-teal">
+                        <span class="material-symbols-outlined text-2xl">smart_toy</span>
+                    </div>
+                    <span class="font-heading font-bold text-xl tracking-tight text-brand-navy">Agentic<span class="text-brand-teal">Pro</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#solutions" class="text-sm font-medium text-gray-600 hover:text-brand-teal transition-colors">Solutions</a>
+                    <a href="#industries" class="text-sm font-medium text-gray-600 hover:text-brand-teal transition-colors">Industries</a>
+                    <a href="#roi-calculator" class="text-sm font-medium text-gray-600 hover:text-brand-teal transition-colors">ROI Calculator</a>
+                    <a href="#case-studies" class="text-sm font-medium text-gray-600 hover:text-brand-teal transition-colors">Case Studies</a>
+                </div>
+                <div>
+                    <a href="#contact" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-bold rounded-lg text-white bg-brand-cta hover:bg-brand-teal transition-all shadow-lg hover:shadow-brand-teal/30 hover:-translate-y-0.5">
+                        Book Audit
+                    </a>
+                    <button class="md:hidden p-2 rounded-md text-gray-600 hover:text-brand-navy hover:bg-gray-100 focus:outline-none">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen pt-32 pb-20 overflow-hidden bg-brand-navy flex items-center">
+        <!-- Background Effects -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-brand-teal/20 rounded-full blur-[120px] animate-pulse-slow"></div>
+            <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-purple-500/20 rounded-full blur-[120px] animate-pulse-slow" style="animation-delay: 2s;"></div>
+            <div class="absolute top-[20%] right-[20%] w-[20%] h-[20%] bg-brand-mint/10 rounded-full blur-[80px]"></div>
+
+            <!-- Grid Pattern -->
+            <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgNDBoNDBWMEgwIiBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiIHN0cm9rZS13aWR0aD0iMSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNhKSIvPjwvc3ZnPg==')] opacity-30"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+            <!-- Text Content -->
+            <div class="text-center lg:text-left reveal-up">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-teal/10 border border-brand-teal/20 mb-6 animate-float">
+                    <span class="w-2 h-2 rounded-full bg-brand-teal animate-pulse"></span>
+                    <span class="text-xs font-bold text-brand-mint tracking-wider uppercase">AI Automation Agency</span>
+                </div>
+                <h1 class="font-heading font-bold text-5xl sm:text-6xl lg:text-7xl leading-[1.1] text-white mb-6">
+                    Scale with <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-teal to-brand-mint">Intelligent AI Agents</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0 font-body leading-relaxed">
+                    Transform manual workflows into profit margins. We build custom AI systems that automate lead generation, content, and operations—24/7.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#roi-calculator" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-xl text-brand-navy bg-brand-teal hover:bg-brand-mint transition-all shadow-[0_0_20px_rgba(40,204,205,0.3)] hover:shadow-[0_0_30px_rgba(40,204,205,0.5)] hover:-translate-y-1">
+                        Calculate Your ROI
+                        <span class="material-symbols-outlined ml-2">calculate</span>
+                    </a>
+                    <a href="#solutions" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-xl text-white border border-white/20 hover:bg-white/10 transition-all backdrop-blur-sm">
+                        Explore Solutions
+                        <span class="material-symbols-outlined ml-2">arrow_downward</span>
+                    </a>
+                </div>
+
+                <div class="mt-12 flex items-center justify-center lg:justify-start gap-8 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+                    <!-- Placeholder logos -->
+                    <span class="text-white/40 font-heading font-bold text-lg">Trusted by innovative brands</span>
+                </div>
+            </div>
+
+            <!-- Interactive Visual (Bubble Cloud) -->
+            <div class="relative h-[500px] w-full hidden lg:block" id="bubble-universe">
+                <div id="bubble-cloud" class="absolute inset-0 flex items-center justify-center">
+                    <!-- Bubbles injected by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-24 bg-brand-light relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-up">
+                <h2 class="font-heading font-bold text-3xl sm:text-4xl text-brand-navy mb-4">The "Manual Grind" is Killing Your Growth</h2>
+                <p class="text-lg text-gray-600">Your team is burning out on data entry, lead qualification, and reporting. Meanwhile, your competitors are automating.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pain Point 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group reveal-up">
+                    <div class="w-14 h-14 bg-red-50 rounded-xl flex items-center justify-center text-red-500 mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl">timer_off</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brand-navy mb-3">Lead Response Lag</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Leads cool down after 5 minutes. If you respond in 2 hours, you have already lost 80% conversion probability.
+                    </p>
+                </div>
+
+                <!-- Pain Point 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group reveal-up" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 bg-orange-50 rounded-xl flex items-center justify-center text-orange-500 mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl">content_paste_off</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brand-navy mb-3">Content Treadmill</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Publishing 5-10 articles/day manually is impossible. You're always behind breaking news while competitors dominate.
+                    </p>
+                </div>
+
+                <!-- Pain Point 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 group reveal-up" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center text-purple-500 mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-3xl">running_with_errors</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brand-navy mb-3">Operational Chaos</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Manual reporting, invoice matching, and scheduling take 20+ hours a week. Time you should spend on strategy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions / Clones Section -->
+    <section id="solutions" class="py-24 bg-brand-navy relative overflow-hidden">
+        <!-- Background Glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-[500px] bg-brand-teal/10 blur-[100px] rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-up">
+                <span class="text-brand-mint font-mono text-sm tracking-widest uppercase mb-2 block">The Solution</span>
+                <h2 class="font-heading font-bold text-3xl sm:text-4xl text-white mb-4">Meet Your New Digital Workforce</h2>
+                <p class="text-lg text-gray-400">Deploy specialized AI agents ("Clones") to handle specific roles in your business with superhuman speed and accuracy.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Clone Cards will be injected here or hardcoded for better control -->
+                <!-- Hardcoding for visual fidelity based on plan -->
+
+                <!-- The Marketer -->
+                <div class="group relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 cursor-pointer overflow-hidden reveal-up" onclick="openCloneModal(0)">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-teal/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brand-teal to-purple-600 flex items-center justify-center text-white mb-6 shadow-lg shadow-purple-500/20 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-3xl">campaign</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-white mb-2">The Marketer</h3>
+                        <p class="text-gray-400 text-sm mb-4">Replaces: Content Writer, SEO Coordinator</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-xs text-gray-300">
+                                <span class="material-symbols-outlined text-brand-teal text-sm mr-2">check_circle</span>
+                                Drafts 10 SEO blogs weekly
+                            </li>
+                            <li class="flex items-center text-xs text-gray-300">
+                                <span class="material-symbols-outlined text-brand-teal text-sm mr-2">check_circle</span>
+                                1 post → 15 social assets
+                            </li>
+                        </ul>
+                        <span class="inline-flex items-center text-brand-mint text-sm font-bold group-hover:translate-x-1 transition-transform">
+                            See Capabilities <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- The Salesperson -->
+                <div class="group relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 cursor-pointer overflow-hidden reveal-up" style="transition-delay: 100ms;" onclick="openCloneModal(1)">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-teal/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brand-teal to-blue-600 flex items-center justify-center text-white mb-6 shadow-lg shadow-blue-500/20 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-3xl">handshake</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-white mb-2">The Salesperson</h3>
+                        <p class="text-gray-400 text-sm mb-4">Replaces: SDR, Appointment Setter</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-xs text-gray-300">
+                                <span class="material-symbols-outlined text-brand-teal text-sm mr-2">check_circle</span>
+                                Responds to leads in < 45s
+                            </li>
+                            <li class="flex items-center text-xs text-gray-300">
+                                <span class="material-symbols-outlined text-brand-teal text-sm mr-2">check_circle</span>
+                                Qualifies & books meetings
+                            </li>
+                        </ul>
+                        <span class="inline-flex items-center text-brand-mint text-sm font-bold group-hover:translate-x-1 transition-transform">
+                            See Capabilities <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- The Support -->
+                <div class="group relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 cursor-pointer overflow-hidden reveal-up" style="transition-delay: 200ms;" onclick="openCloneModal(2)">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-teal/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brand-teal to-green-600 flex items-center justify-center text-white mb-6 shadow-lg shadow-green-500/20 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-3xl">support_agent</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-white mb-2">The Support</h3>
+                        <p class="text-gray-400 text-sm mb-4">Replaces: CS Rep, Help Desk</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center text-xs text-gray-300">
+                                <span class="material-symbols-outlined text-brand-teal text-sm mr-2">check_circle</span>
+                                Resolves 80% tickets instantly
+                            </li>
+                            <li class="flex items-center text-xs text-gray-300">
+                                <span class="material-symbols-outlined text-brand-teal text-sm mr-2">check_circle</span>
+                                24/7 Knowledge Base Access
+                            </li>
+                        </ul>
+                        <span class="inline-flex items-center text-brand-mint text-sm font-bold group-hover:translate-x-1 transition-transform">
+                            See Capabilities <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool 1: ROI Calculator -->
+    <section id="roi-calculator" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal-up">
+                    <span class="text-brand-teal font-bold text-sm tracking-widest uppercase mb-2 block">Interactive Tool</span>
+                    <h2 class="font-heading font-bold text-4xl text-brand-navy mb-6">Calculate Your Potential Savings</h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        See exactly how much revenue you're leaking through manual inefficiencies. Our AI agents typically pay for themselves in week 1.
+                    </p>
+
+                    <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+                        <h4 class="font-bold text-brand-navy mb-4 flex items-center">
+                            <span class="material-symbols-outlined text-brand-teal mr-2">trending_up</span>
+                            Typical Results
+                        </h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-sm text-gray-600">
+                                <span class="w-2 h-2 rounded-full bg-green-500 mr-3"></span>
+                                20+ Hours Reclaimed Per Employee/Week
+                            </li>
+                            <li class="flex items-center text-sm text-gray-600">
+                                <span class="w-2 h-2 rounded-full bg-green-500 mr-3"></span>
+                                300% Increase in Lead Response Speed
+                            </li>
+                            <li class="flex items-center text-sm text-gray-600">
+                                <span class="w-2 h-2 rounded-full bg-green-500 mr-3"></span>
+                                40% Reduction in Operational Costs
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Calculator UI -->
+                <div class="bg-white rounded-3xl shadow-2xl border border-gray-100 p-8 reveal-up relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-brand-teal to-brand-mint"></div>
+
+                    <div class="space-y-8">
+                        <!-- Input 1 -->
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <label class="font-bold text-brand-navy text-sm">Number of Employees</label>
+                                <span class="font-mono text-brand-teal font-bold" id="val-employees">5</span>
+                            </div>
+                            <input type="range" min="1" max="50" value="5" id="input-employees" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-brand-teal">
+                        </div>
+
+                        <!-- Input 2 -->
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <label class="font-bold text-brand-navy text-sm">Workflows to Automate</label>
+                                <span class="font-mono text-brand-teal font-bold" id="val-workflows">3</span>
+                            </div>
+                            <input type="range" min="1" max="10" value="3" id="input-workflows" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-brand-teal">
+                        </div>
+
+                        <!-- Results -->
+                        <div class="bg-brand-navy rounded-2xl p-6 text-white mt-8 relative overflow-hidden">
+                            <div class="absolute -right-10 -top-10 w-32 h-32 bg-brand-teal/20 rounded-full blur-2xl"></div>
+
+                            <div class="grid grid-cols-2 gap-6 relative z-10">
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase tracking-widest mb-1">Annual Savings</p>
+                                    <p class="font-mono text-3xl font-bold text-brand-mint" id="display-savings">$540,000</p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-400 uppercase tracking-widest mb-1">Payback Period</p>
+                                    <p class="font-mono text-3xl font-bold text-white"><span id="display-payback">1</span> Month</p>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-6 border-t border-white/10">
+                                <button class="w-full py-3 bg-brand-teal hover:bg-brand-mint text-brand-navy font-bold rounded-xl transition-colors shadow-lg shadow-brand-teal/20">
+                                    Get Detailed Breakdown
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section id="industries" class="py-24 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-up">
+                <h2 class="font-heading font-bold text-3xl sm:text-4xl text-brand-navy mb-4">Industry-Specific AI Solutions</h2>
+                <p class="text-lg text-gray-600">We don't do generic. We build specialized agents for your specific business model.</p>
+            </div>
+
+            <!-- Industry Search/Tags -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12 reveal-up" id="popular-tags">
+                <!-- Tags injected by JS -->
+            </div>
+
+            <!-- Dynamic Content Area -->
+            <div id="industry-display" class="bg-white rounded-3xl shadow-xl border border-gray-100 p-8 md:p-12 transition-all duration-300 reveal-up">
+                <div class="flex items-center justify-center h-64">
+                    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-brand-teal"></div>
+                </div>
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool 2: Decision Quiz -->
+    <section class="py-24 bg-brand-navy relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgNDBoNDBWMEgwIiBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiIHN0cm9rZS13aWR0aD0iMSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNhKSIvPjwvc3ZnPg==')] opacity-20"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12 reveal-up">
+                <h2 class="font-heading font-bold text-3xl sm:text-4xl text-white mb-4">Is Your Business Ready for AI?</h2>
+                <p class="text-lg text-gray-400">Take this 1-minute assessment to find out if you're ready to scale.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-8 shadow-2xl reveal-up" id="ai-quiz-container">
+                <!-- Quiz Injected by JS -->
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="max-w-xl mx-auto mt-8 h-2 bg-gray-700 rounded-full overflow-hidden reveal-up hidden" id="ai-progress-container">
+                <div class="h-full bg-brand-teal transition-all duration-500" id="ai-progress-bar" style="width: 0%"></div>
+            </div>
+
+            <!-- Quiz Nav Buttons -->
+            <div class="flex justify-between max-w-xl mx-auto mt-8 reveal-up hidden" id="quiz-nav">
+                <button id="ai-btn-prev" class="px-6 py-2 rounded-lg text-white hover:bg-white/10 transition-colors invisible">Back</button>
+                <button id="ai-btn-next" class="px-6 py-2 rounded-lg bg-brand-teal text-brand-navy font-bold hover:bg-brand-mint transition-colors disabled:opacity-50 disabled:cursor-not-allowed">Next Question</button>
+            </div>
+
+            <!-- Quiz Results (Hidden initially) -->
+            <div id="ai-results" class="hidden max-w-2xl mx-auto bg-white rounded-3xl p-8 shadow-2xl">
+                <div class="text-center mb-6">
+                    <div class="inline-block p-4 rounded-full bg-brand-light mb-4">
+                        <span class="text-4xl font-bold text-brand-navy" id="ai-score-value">0</span>
+                        <span class="text-gray-500 text-sm">/ 100</span>
+                    </div>
+                    <div id="ai-result-content"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies / Social Proof -->
+    <section id="case-studies" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal-up">
+                <h2 class="font-heading font-bold text-3xl sm:text-4xl text-brand-navy mb-4">Real Results, Real Data</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Case Study 1 -->
+                <article class="bg-gray-50 rounded-3xl p-8 border border-gray-100 reveal-up">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 font-bold">SD</div>
+                        <div>
+                            <h3 class="font-bold text-brand-navy">Spark Digital</h3>
+                            <p class="text-sm text-gray-500">Digital Marketing Agency</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-white p-4 rounded-xl shadow-sm text-center">
+                            <p class="text-2xl font-black text-brand-teal">2.5X</p>
+                            <p class="text-xs text-gray-500 uppercase">Client Growth</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm text-center">
+                            <p class="text-2xl font-black text-purple-600">15X</p>
+                            <p class="text-xs text-gray-500 uppercase">ROI Year 1</p>
+                        </div>
+                    </div>
+                    <blockquote class="italic text-gray-600 mb-6">"Spark Digital was drowning in manual reporting. AI automation freed up 40+ hours per week, allowing us to take on new clients without hiring."</blockquote>
+                    <a href="#" class="text-brand-cta font-bold hover:underline">Read full story &rarr;</a>
+                </article>
+
+                <!-- Case Study 2 -->
+                <article class="bg-gray-50 rounded-3xl p-8 border border-gray-100 reveal-up" style="transition-delay: 100ms;">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-orange-600 font-bold">SC</div>
+                        <div>
+                            <h3 class="font-bold text-brand-navy">Sweet Crumb Bakery</h3>
+                            <p class="text-sm text-gray-500">Multi-Location Retail</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-white p-4 rounded-xl shadow-sm text-center">
+                            <p class="text-2xl font-black text-brand-teal">25hr</p>
+                            <p class="text-xs text-gray-500 uppercase">Saved Weekly</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm text-center">
+                            <p class="text-2xl font-black text-orange-600">3rd</p>
+                            <p class="text-xs text-gray-500 uppercase">Location Opened</p>
+                        </div>
+                    </div>
+                    <blockquote class="italic text-gray-600 mb-6">"I was spending 30 hours a week on social media and admin. Now AI handles the scheduling and reviews, and I focus on baking."</blockquote>
+                    <a href="#" class="text-brand-cta font-bold hover:underline">Read full story &rarr;</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section (AEO Optimized) -->
+    <section class="py-24 bg-brand-light">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal-up">
+                <h2 class="font-heading font-bold text-3xl sm:text-4xl text-brand-navy mb-4">Frequently Asked Questions</h2>
+                <p class="text-gray-600">Answers to help you decide.</p>
+            </div>
+
+            <div class="space-y-4" id="faq-container">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden reveal-up faq-item">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none faq-question">
+                        <span class="font-bold text-brand-navy">How much does AI automation cost?</span>
+                        <span class="material-symbols-outlined text-gray-400 transition-transform duration-300">expand_more</span>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-answer">
+                        <p class="text-gray-600">Our packages start at $950/month for specific workflow automations. Enterprise custom builds typically range from $5k-$20k implementation fees with ongoing maintenance.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden reveal-up faq-item">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none faq-question">
+                        <span class="font-bold text-brand-navy">Is my data secure with AI?</span>
+                        <span class="material-symbols-outlined text-gray-400 transition-transform duration-300">expand_more</span>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-answer">
+                        <p class="text-gray-600">Absolutely. We use enterprise-grade encryption and configure AI models (like OpenAI Enterprise) to ensure your data is NOT used for training public models. We adhere to strict GDPR and SOC2 compliance standards.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden reveal-up faq-item">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none faq-question">
+                        <span class="font-bold text-brand-navy">Will AI replace my employees?</span>
+                        <span class="material-symbols-outlined text-gray-400 transition-transform duration-300">expand_more</span>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-answer">
+                        <p class="text-gray-600">Our goal is replacement of <i>tasks</i>, not people. AI handles the repetitive drudgery (data entry, scheduling), freeing your team to focus on strategy, creativity, and customer relationships.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-brand-teal rounded flex items-center justify-center text-brand-navy">
+                            <span class="material-symbols-outlined text-xl">smart_toy</span>
+                        </div>
+                        <span class="font-heading font-bold text-xl">Agentic<span class="text-brand-teal">Pro</span></span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm mb-6">
+                        We build the intelligent infrastructure that powers the next generation of business. Automate, optimize, and scale.
+                    </p>
+                    <div class="flex gap-4">
+                        <!-- Social Icons -->
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-teal hover:text-brand-navy transition-colors">
+                            <span class="material-symbols-outlined text-sm">public</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-teal hover:text-brand-navy transition-colors">
+                            <span class="material-symbols-outlined text-sm">mail</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-6">Solutions</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#" class="hover:text-brand-teal transition-colors">Lead Gen AI</a></li>
+                        <li><a href="#" class="hover:text-brand-teal transition-colors">Content Automation</a></li>
+                        <li><a href="#" class="hover:text-brand-teal transition-colors">Support Bots</a></li>
+                        <li><a href="#" class="hover:text-brand-teal transition-colors">Operations</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-6">Company</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#" class="hover:text-brand-teal transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-brand-teal transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-brand-teal transition-colors">Blog</a></li>
+                        <li><a href="#contact" class="hover:text-brand-teal transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Agentic Marketing Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Clone Modal (Hidden) -->
+    <div id="clone-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-brand-navy/90 backdrop-blur-md p-4">
+        <div class="bg-white rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl relative animate-float">
+            <button onclick="closeCloneModal()" class="absolute top-4 right-4 p-2 rounded-full hover:bg-gray-100 transition-colors">
+                <span class="material-symbols-outlined text-gray-500">close</span>
+            </button>
+            <div class="p-8 md:p-12">
+                <div class="flex flex-col items-center text-center">
+                    <div id="modal-img-container" class="w-24 h-24 rounded-full bg-brand-teal flex items-center justify-center text-white mb-6">
+                        <span class="material-symbols-outlined text-4xl" id="modal-icon">smart_toy</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-3xl text-brand-navy mb-8" id="modal-title">Clone Title</h3>
+                    <div id="modal-body" class="w-full text-left space-y-8">
+                        <!-- Injected Content -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Niche Modal (Hidden) -->
+    <div id="niche-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-brand-navy/95 backdrop-blur-md p-4">
+        <div class="w-full max-w-5xl max-h-[90vh] overflow-y-auto relative" id="modal-content">
+            <button onclick="closeModal()" class="fixed top-4 right-4 z-[110] p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <!-- Content Injected -->
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="assets/js/home.js"></script>
+</body>
+</html>
