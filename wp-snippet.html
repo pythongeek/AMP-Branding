@@ -1,20 +1,23 @@
 <!--
-    START: Agentic Marketing Pro Homepage V2 (WP-Compatible Snippet)
+    START: Agentic Marketing Pro Homepage V3 (Comprehensive Services)
     Copy everything below this line into your WordPress Custom HTML Block or Code Editor.
 -->
 
-<!-- Load Tailwind & Fonts (Scoped to avoid conflicts if possible) -->
+<!-- Load Tailwind & Fonts (Scoped to avoid conflicts) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = {
-        prefix: 'amp-', // Scoped class names to prevent theme conflicts
+        prefix: 'amp-', // Scoped class names
         theme: {
             extend: {
                 colors: {
                     teal: '#28CCCD',
-                    navy: '#0A1628', // Darker navy for background
+                    navy: '#0A1628',
                     purple: '#8b5cf6',
                     mint: '#6AFADF',
+                    orange: '#F97316',
+                    red: '#EF4444',
+                    blue: '#3B82F6',
                 },
                 fontFamily: {
                     sans: ['"Plus Jakarta Sans"', 'sans-serif'],
@@ -23,11 +26,16 @@
                 animation: {
                     'spin-slow': 'spin 12s linear infinite',
                     'pulse-glow': 'pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    'float-y': 'float-y 4s ease-in-out infinite',
                 },
                 keyframes: {
                     'pulse-glow': {
                         '0%, 100%': { opacity: 1, boxShadow: '0 0 20px #28CCCD' },
                         '50%': { opacity: .5, boxShadow: '0 0 10px #28CCCD' },
+                    },
+                    'float-y': {
+                        '0%, 100%': { transform: 'translateY(0)' },
+                        '50%': { transform: 'translateY(-10px)' },
                     }
                 }
             }
@@ -122,23 +130,18 @@
         transform-style: preserve-3d;
     }
 
-    /* Loader */
-    .amp-loader {
-        border: 3px solid rgba(40, 204, 205, 0.1);
-        border-left-color: #28CCCD;
-        border-radius: 50%;
-        width: 24px;
-        height: 24px;
-        animation: spin 1s linear infinite;
+    /* Tabs Logic (CSS-only approach for simple toggles) */
+    .tab-content {
+        display: none;
+        animation: fadeIn 0.5s;
     }
-    @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
-
-    /* Floating Animation */
-    @keyframes float-y {
-        0%, 100% { transform: translateY(0); }
-        50% { transform: translateY(-10px); }
+    .tab-content.active {
+        display: block;
     }
-    .animate-float-y { animation: float-y 4s ease-in-out infinite; }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
 </style>
 
 <div id="amp-homepage-wrapper" class="amp-min-h-screen">
@@ -149,13 +152,13 @@
     <!-- SECTION 1: HERO (Data Flow) -->
     <section class="amp-relative amp-z-10 amp-min-h-screen amp-flex amp-items-center amp-justify-center amp-overflow-hidden amp-pt-20">
         <!-- Floating Cyber Elements -->
-        <div class="amp-absolute amp-top-20 amp-left-10 amp-w-64 amp-h-64 amp-bg-teal-500/10 amp-rounded-full amp-blur-3xl animate-float-y"></div>
-        <div class="amp-absolute amp-bottom-20 amp-right-10 amp-w-96 amp-h-96 amp-bg-purple-500/10 amp-rounded-full amp-blur-3xl animate-float-y" style="animation-delay: 2s;"></div>
+        <div class="amp-absolute amp-top-20 amp-left-10 amp-w-64 amp-h-64 amp-bg-teal-500/10 amp-rounded-full amp-blur-3xl amp-animate-float-y"></div>
+        <div class="amp-absolute amp-bottom-20 amp-right-10 amp-w-96 amp-h-96 amp-bg-purple-500/10 amp-rounded-full amp-blur-3xl amp-animate-float-y" style="animation-delay: 2s;"></div>
 
         <div class="amp-text-center amp-max-w-5xl amp-mx-auto amp-px-4">
-            <div class="amp-inline-block amp-mb-6 amp-px-4 amp-py-1 amp-rounded-full amp-border amp-border-teal/30 amp-bg-teal/5 amp-backdrop-blur-md animate-float-y">
+            <div class="amp-inline-block amp-mb-6 amp-px-4 amp-py-1 amp-rounded-full amp-border amp-border-teal/30 amp-bg-teal/5 amp-backdrop-blur-md amp-animate-float-y">
                 <span class="amp-terminal-text amp-text-xs amp-font-bold amp-tracking-widest amp-uppercase">
-                    <span class="amp-animate-pulse">●</span> System Online: AI Agent Network Active
+                    <span class="amp-animate-pulse">●</span> System Online: Intelligent Agents Active
                 </span>
             </div>
 
@@ -167,23 +170,16 @@
 
             <p class="amp-text-gray-400 amp-text-lg md:amp-text-xl amp-max-w-2xl amp-mx-auto amp-mb-10 amp-font-light">
                 Stop competing on manual labor. Start competing on intelligence.
-                We deploy autonomous AI agents that rewrite the rules of industry profit margins.
+                We deploy autonomous AI agents (GEO, SEO, n8n) that rewrite the rules of industry profit margins.
             </p>
 
             <div class="amp-flex amp-flex-col md:amp-flex-row amp-gap-6 amp-justify-center">
-                <a href="#simulator" class="amp-group amp-relative amp-px-8 amp-py-4 amp-bg-teal amp-text-navy amp-font-bold amp-rounded-xl amp-overflow-hidden amp-transition-all hover:amp-scale-105 hover:amp-shadow-[0_0_40px_rgba(40,204,205,0.4)]">
+                <a href="#services" class="amp-group amp-relative amp-px-8 amp-py-4 amp-bg-teal amp-text-navy amp-font-bold amp-rounded-xl amp-overflow-hidden amp-transition-all hover:amp-scale-105 hover:amp-shadow-[0_0_40px_rgba(40,204,205,0.4)]">
                     <span class="amp-relative amp-z-10 amp-flex amp-items-center amp-gap-2">
-                        Initialize Simulation
-                        <span class="material-symbols-outlined">rocket_launch</span>
-                    </span>
-                    <div class="amp-absolute amp-inset-0 amp-bg-white/20 amp-translate-y-full group-hover:amp-translate-y-0 amp-transition-transform"></div>
-                </a>
-
-                <a href="#services" class="amp-group amp-px-8 amp-py-4 amp-glass amp-text-white amp-font-bold amp-rounded-xl amp-transition-all hover:amp-bg-white/10 hover:amp-border-teal/50">
-                    <span class="amp-flex amp-items-center amp-gap-2">
-                        View Neural Architecture
+                        View The Architecture
                         <span class="material-symbols-outlined">account_tree</span>
                     </span>
+                    <div class="amp-absolute amp-inset-0 amp-bg-white/20 amp-translate-y-full group-hover:amp-translate-y-0 amp-transition-transform"></div>
                 </a>
             </div>
         </div>
@@ -239,7 +235,7 @@
                             <div class="amp-absolute amp-bottom-4 amp-w-full amp-text-center amp-text-xs amp-font-bold amp-uppercase amp-tracking-widest">Hybrid</div>
                         </div>
                         <!-- Bar 3: AI Native -->
-                        <div class="amp-w-1/3 amp-bg-gradient-to-t amp-from-teal amp-to-mint amp-rounded-t-lg amp-relative amp-shadow-[0_0_30px_rgba(40,204,205,0.3)] animate-pulse-glow" style="height: 85%">
+                        <div class="amp-w-1/3 amp-bg-gradient-to-t amp-from-teal amp-to-mint amp-rounded-t-lg amp-relative amp-shadow-[0_0_30px_rgba(40,204,205,0.3)] amp-animate-pulse-glow" style="height: 85%">
                             <div class="amp-absolute amp-bottom-full amp-w-full amp-text-center amp-pb-2 amp-text-mint amp-font-mono amp-font-bold amp-text-lg">60%+</div>
                             <div class="amp-absolute amp-bottom-4 amp-w-full amp-text-center amp-text-navy amp-text-xs amp-font-bold amp-uppercase amp-tracking-widest">AI Native</div>
                         </div>
@@ -252,7 +248,7 @@
         </div>
     </section>
 
-    <!-- SECTION 3: HOLOGRAPHIC SERVICES (The Clones) -->
+    <!-- SECTION 3: THE DIGITAL WORKFORCE (SERVICES GRID) -->
     <section id="services" class="amp-relative amp-z-10 amp-py-24 amp-overflow-hidden">
         <!-- Background Grid -->
         <div class="amp-absolute amp-inset-0 amp-bg-[linear-gradient(rgba(40,204,205,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(40,204,205,0.05)_1px,transparent_1px)] amp-bg-[size:40px_40px] amp-opacity-20"></div>
@@ -262,33 +258,32 @@
                 <span class="amp-text-teal amp-font-mono amp-text-sm amp-tracking-widest amp-uppercase">Deploy Your Agents</span>
                 <h2 class="amp-font-sans amp-font-bold amp-text-4xl amp-mt-2 amp-mb-4">The Digital Workforce</h2>
                 <p class="amp-text-gray-400 amp-max-w-2xl amp-mx-auto">
-                    Specialized AI agents designed to seamlessly integrate into your existing workflow.
+                    We engineer specialized AI agents designed to seamlessly integrate into your existing workflow (n8n, Make, OpenAI).
                 </p>
             </div>
 
-            <div class="amp-grid md:amp-grid-cols-3 amp-gap-8 tilt-wrapper">
+            <div class="amp-grid md:amp-grid-cols-2 lg:amp-grid-cols-3 amp-gap-8 tilt-wrapper">
 
-                <!-- Service 1 -->
+                <!-- Service 1: GEO/SEO -->
                 <div class="amp-holo-card amp-glass amp-rounded-2xl amp-p-8 tilt-card">
                     <div class="amp-w-16 amp-h-16 amp-rounded-full amp-bg-gradient-to-br amp-from-teal amp-to-blue-600 amp-flex amp-items-center amp-justify-center amp-mb-6 amp-shadow-lg amp-shadow-teal/20">
-                        <span class="material-symbols-outlined amp-text-3xl amp-text-white">campaign</span>
+                        <span class="material-symbols-outlined amp-text-3xl amp-text-white">query_stats</span>
                     </div>
-                    <h3 class="amp-font-bold amp-text-xl amp-mb-2">The Growth Engine</h3>
+                    <h3 class="amp-font-bold amp-text-xl amp-mb-2">The Growth Engine (GEO)</h3>
                     <p class="amp-text-gray-400 amp-text-sm amp-mb-6">
-                        Autonomous content creation and distribution. Researches trends, drafts SEO articles, and repurposes for social media instantly.
+                        Dominate AI Search (ChatGPT, Perplexity). We structure your data with Schema markup so AI cites YOU as the authority.
                     </p>
                     <ul class="amp-space-y-2 amp-mb-8">
                         <li class="amp-flex amp-items-center amp-text-xs amp-text-teal">
-                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> SEO Blog Writing
+                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Generative Engine Optimization
                         </li>
                         <li class="amp-flex amp-items-center amp-text-xs amp-text-teal">
-                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Social Media Scheduling
+                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Programmatic SEO
                         </li>
                     </ul>
-                    <button class="amp-w-full amp-py-2 amp-border amp-border-teal/30 amp-text-teal amp-rounded-lg hover:amp-bg-teal hover:amp-text-navy amp-transition-colors amp-font-bold amp-text-sm">View Capabilities</button>
                 </div>
 
-                <!-- Service 2 -->
+                <!-- Service 2: Sales Clone -->
                 <div class="amp-holo-card amp-glass amp-rounded-2xl amp-p-8 tilt-card amp-border-teal/30">
                     <div class="amp-w-16 amp-h-16 amp-rounded-full amp-bg-gradient-to-br amp-from-purple amp-to-pink-600 amp-flex amp-items-center amp-justify-center amp-mb-6 amp-shadow-lg amp-shadow-purple/20">
                         <span class="material-symbols-outlined amp-text-3xl amp-text-white">handshake</span>
@@ -299,16 +294,15 @@
                     </p>
                     <ul class="amp-space-y-2 amp-mb-8">
                         <li class="amp-flex amp-items-center amp-text-xs amp-text-purple">
-                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Instant Lead Response
+                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Instant Lead Response (<45s)
                         </li>
                         <li class="amp-flex amp-items-center amp-text-xs amp-text-purple">
-                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Calendar Booking
+                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Calendar Booking Automation
                         </li>
                     </ul>
-                    <button class="amp-w-full amp-py-2 amp-border amp-border-purple/30 amp-text-purple amp-rounded-lg hover:amp-bg-purple hover:amp-text-white amp-transition-colors amp-font-bold amp-text-sm">View Capabilities</button>
                 </div>
 
-                <!-- Service 3 -->
+                <!-- Service 3: Ops/Admin -->
                 <div class="amp-holo-card amp-glass amp-rounded-2xl amp-p-8 tilt-card">
                     <div class="amp-w-16 amp-h-16 amp-rounded-full amp-bg-gradient-to-br amp-from-orange-500 amp-to-red-600 amp-flex amp-items-center amp-justify-center amp-mb-6 amp-shadow-lg amp-shadow-orange-500/20">
                         <span class="material-symbols-outlined amp-text-3xl amp-text-white">analytics</span>
@@ -319,136 +313,220 @@
                     </p>
                     <ul class="amp-space-y-2 amp-mb-8">
                         <li class="amp-flex amp-items-center amp-text-xs amp-text-orange-400">
-                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Automated Reporting
+                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Automated Reporting (BI)
                         </li>
                         <li class="amp-flex amp-items-center amp-text-xs amp-text-orange-400">
-                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> CRM Syncing
+                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> CRM Syncing (n8n Workflows)
                         </li>
                     </ul>
-                    <button class="amp-w-full amp-py-2 amp-border amp-border-orange-500/30 amp-text-orange-400 amp-rounded-lg hover:amp-bg-orange-500 hover:amp-text-white amp-transition-colors amp-font-bold amp-text-sm">View Capabilities</button>
                 </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION 4: TOOL 1 - AI PROFIT SIMULATOR -->
-    <section id="simulator" class="amp-relative amp-z-10 amp-py-24 amp-bg-black/40">
-        <div class="amp-max-w-4xl amp-mx-auto amp-px-4">
-            <div class="amp-glass amp-rounded-3xl amp-p-8 md:amp-p-12 amp-border-t-4 amp-border-t-teal">
-                <div class="amp-flex amp-items-center amp-gap-4 amp-mb-8">
-                    <span class="material-symbols-outlined amp-text-teal amp-text-4xl">terminal</span>
-                    <div>
-                        <h2 class="amp-font-bold amp-text-3xl">AI Profit Simulator</h2>
-                        <p class="amp-text-gray-400 amp-text-sm">Simulate the financial impact of deploying agents.</p>
+                 <!-- Service 4: Technical SEO -->
+                <div class="amp-holo-card amp-glass amp-rounded-2xl amp-p-8 tilt-card">
+                    <div class="amp-w-16 amp-h-16 amp-rounded-full amp-bg-gradient-to-br amp-from-blue-500 amp-to-cyan-600 amp-flex amp-items-center amp-justify-center amp-mb-6 amp-shadow-lg amp-shadow-blue-500/20">
+                        <span class="material-symbols-outlined amp-text-3xl amp-text-white">code</span>
                     </div>
+                    <h3 class="amp-font-bold amp-text-xl amp-mb-2">Technical SEO Agent</h3>
+                    <p class="amp-text-gray-400 amp-text-sm amp-mb-6">
+                        Autonomous auditing and fixing. AI agents crawl your site, fix meta-tags, broken links, and optimize schema in real-time.
+                    </p>
+                    <ul class="amp-space-y-2 amp-mb-8">
+                        <li class="amp-flex amp-items-center amp-text-xs amp-text-blue-400">
+                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Schema.org Entity Modeling
+                        </li>
+                        <li class="amp-flex amp-items-center amp-text-xs amp-text-blue-400">
+                            <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Core Web Vitals Monitoring
+                        </li>
+                    </ul>
                 </div>
 
-                <!-- Input Stage -->
-                <div id="sim-stage-input" class="amp-space-y-6">
-                    <div class="amp-grid md:amp-grid-cols-2 amp-gap-6">
-                        <div>
-                            <label class="amp-block amp-text-sm amp-font-bold amp-mb-2 amp-text-gray-300">Industry</label>
-                            <select id="sim-industry" class="amp-w-full amp-bg-navy amp-border amp-border-gray-700 amp-rounded-lg amp-p-3 amp-text-white focus:amp-border-teal focus:amp-outline-none">
-                                <option value="marketing">Marketing Agency</option>
-                                <option value="ecommerce">E-commerce</option>
-                                <option value="realestate">Real Estate</option>
-                                <option value="saas">SaaS / Tech</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label class="amp-block amp-text-sm amp-font-bold amp-mb-2 amp-text-gray-300">Monthly Revenue ($)</label>
-                            <input type="number" id="sim-revenue" placeholder="50000" class="amp-w-full amp-bg-navy amp-border amp-border-gray-700 amp-rounded-lg amp-p-3 amp-text-white focus:amp-border-teal focus:amp-outline-none">
-                        </div>
-                    </div>
-                    <button onclick="runSimulation()" class="amp-w-full amp-py-4 amp-bg-teal amp-text-navy amp-font-bold amp-rounded-xl hover:amp-bg-mint amp-transition-all amp-flex amp-items-center amp-justify-center amp-gap-2 amp-shadow-[0_0_20px_rgba(40,204,205,0.3)]">
-                        Initialize Prediction Model
-                        <span class="material-symbols-outlined">play_arrow</span>
-                    </button>
-                </div>
-
-                <!-- Processing Stage (Hidden) -->
-                <div id="sim-stage-process" class="amp-hidden amp-py-12 amp-text-center">
-                    <div class="amp-w-16 amp-h-16 amp-border-4 amp-border-teal/20 amp-border-t-teal amp-rounded-full amp-animate-spin amp-mx-auto amp-mb-6"></div>
-                    <div class="amp-font-mono amp-text-teal amp-h-6" id="sim-log-text">Initializing core...</div>
-                    <div class="amp-w-full amp-bg-gray-800 amp-h-2 amp-rounded-full amp-mt-6 amp-overflow-hidden">
-                        <div id="sim-progress" class="amp-h-full amp-bg-teal amp-w-0 amp-transition-all amp-duration-300"></div>
-                    </div>
-                </div>
-
-                <!-- Result Stage (Hidden) -->
-                <div id="sim-stage-result" class="amp-hidden amp-text-center">
-                    <p class="amp-text-gray-400 amp-uppercase amp-tracking-widest amp-text-sm amp-mb-2">Projected 12-Month Net Profit</p>
-                    <div class="amp-text-5xl md:amp-text-6xl amp-font-mono amp-font-bold amp-text-teal amp-mb-8 amp-neon-text" id="sim-final-amount">$0.00</div>
-
-                    <div class="amp-bg-navy/50 amp-rounded-xl amp-p-6 amp-border amp-border-white/10 amp-mb-8">
-                        <div class="amp-flex amp-justify-between amp-items-center amp-mb-2">
-                            <span class="amp-text-gray-400">Efficiency Gain</span>
-                            <span class="amp-text-mint font-bold">+240%</span>
-                        </div>
-                        <div class="amp-flex amp-justify-between amp-items-center">
-                            <span class="amp-text-gray-400">Hours Saved</span>
-                            <span class="amp-text-mint font-bold">1,240 hrs</span>
-                        </div>
-                    </div>
-
-                    <div class="amp-bg-teal/10 amp-rounded-xl amp-p-6 amp-border amp-border-teal/20">
-                        <h4 class="amp-font-bold amp-text-white amp-mb-2">Unlock Detailed Roadmap</h4>
-                        <p class="amp-text-sm amp-text-gray-400 amp-mb-4">Get the full breakdown of exactly which agents will generate this profit.</p>
-                        <form class="amp-flex amp-gap-2" onsubmit="event.preventDefault(); alert('Redirecting to full report...');">
-                            <input type="email" placeholder="Enter your email" required class="amp-flex-1 amp-bg-navy amp-border amp-border-gray-600 amp-rounded-lg amp-p-3 amp-text-white focus:amp-border-teal focus:amp-outline-none">
-                            <button type="submit" class="amp-px-6 amp-py-3 amp-bg-teal amp-text-navy amp-font-bold amp-rounded-lg hover:amp-bg-mint amp-transition-colors">Unlock</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION 5: TOOL 2 - COMPETITOR SCANNER -->
-    <section class="amp-relative amp-z-10 amp-py-24">
-        <div class="amp-max-w-4xl amp-mx-auto amp-px-4">
-            <div class="amp-glass amp-rounded-3xl amp-p-8 md:amp-p-12 amp-border-l-4 amp-border-l-purple">
-                <div class="amp-flex amp-items-center amp-gap-4 amp-mb-8">
-                    <span class="material-symbols-outlined amp-text-purple amp-text-4xl">radar</span>
-                    <div>
-                        <h2 class="amp-font-bold amp-text-3xl">Competitor Gap Analysis</h2>
-                        <p class="amp-text-gray-400 amp-text-sm">See what automation stack your competitors are running.</p>
-                    </div>
-                </div>
-
-                <div class="amp-relative">
-                    <div class="amp-absolute amp-top-1/2 amp-left-4 amp--translate-y-1/2 amp-text-gray-500">
-                        <span class="material-symbols-outlined">link</span>
-                    </div>
-                    <input type="text" id="scan-url" placeholder="enter-competitor-url.com" class="amp-w-full amp-bg-navy amp-border amp-border-gray-700 amp-rounded-xl amp-pl-12 amp-pr-32 amp-py-4 amp-text-white focus:amp-border-purple focus:amp-outline-none">
-                    <button onclick="runScan()" class="amp-absolute amp-top-2 amp-right-2 amp-bottom-2 amp-px-6 amp-bg-purple amp-text-white amp-font-bold amp-rounded-lg hover:amp-bg-purple/80 amp-transition-colors">
-                        Scan
-                    </button>
-                </div>
-
-                <div id="scan-result" class="amp-hidden amp-mt-8 amp-p-6 amp-bg-navy/50 amp-rounded-xl amp-border amp-border-dashed amp-border-gray-600">
-                     <div class="amp-flex amp-items-start amp-gap-4">
-                        <div class="amp-w-10 amp-h-10 amp-rounded-full amp-bg-red-500/20 amp-flex amp-items-center amp-justify-center amp-text-red-500">
-                            <span class="material-symbols-outlined">warning</span>
-                        </div>
-                        <div>
-                            <h4 class="amp-font-bold amp-text-white">Gap Detected</h4>
-                            <p class="amp-text-sm amp-text-gray-400 amp-mt-1">
-                                We found <span class="amp-text-white amp-font-bold">3 AI Agents</span> active on this domain.
+                 <!-- Service 5: n8n Automation -->
+                <div class="amp-holo-card amp-glass amp-rounded-2xl amp-p-8 tilt-card md:amp-col-span-2 lg:amp-col-span-2">
+                    <div class="amp-flex amp-flex-col md:amp-flex-row amp-gap-8 amp-items-center">
+                        <div class="amp-flex-1">
+                            <div class="amp-w-16 amp-h-16 amp-rounded-full amp-bg-gradient-to-br amp-from-red-500 amp-to-pink-600 amp-flex amp-items-center amp-justify-center amp-mb-6 amp-shadow-lg amp-shadow-red-500/20">
+                                <span class="material-symbols-outlined amp-text-3xl amp-text-white">hub</span>
+                            </div>
+                            <h3 class="amp-font-bold amp-text-xl amp-mb-2">The Neural Nervous System (n8n)</h3>
+                            <p class="amp-text-gray-400 amp-text-sm amp-mb-6">
+                                We don't just "use AI". We engineer intelligent workflows using n8n that connect your fragmented apps (CRM, Email, Slack, Stripe) into a single, self-healing organism.
                             </p>
-                            <ul class="amp-mt-3 amp-space-y-1 amp-text-xs amp-text-gray-500">
-                                <li>• Chatbot / Lead Capture</li>
-                                <li>• Programmatic SEO Schema</li>
-                                <li>• Automated Email Sequences</li>
+                            <ul class="amp-grid amp-grid-cols-2 amp-gap-2">
+                                <li class="amp-flex amp-items-center amp-text-xs amp-text-red-400">
+                                    <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Webhook Triggers
+                                </li>
+                                <li class="amp-flex amp-items-center amp-text-xs amp-text-red-400">
+                                    <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Database Sync (Supabase)
+                                </li>
+                                <li class="amp-flex amp-items-center amp-text-xs amp-text-red-400">
+                                    <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> AI Logic Routing
+                                </li>
+                                <li class="amp-flex amp-items-center amp-text-xs amp-text-red-400">
+                                    <span class="material-symbols-outlined amp-text-sm amp-mr-2">check</span> Slack Alerts
+                                </li>
                             </ul>
-                            <div class="amp-mt-4">
-                                <a href="#contact" class="amp-text-purple amp-font-bold amp-text-sm hover:amp-underline">Get the counter-strategy report &rarr;</a>
+                        </div>
+                        <!-- Stylized n8n Canvas Mockup -->
+                        <div class="amp-w-full md:amp-w-1/2 amp-h-48 amp-bg-navy/80 amp-rounded-xl amp-border amp-border-gray-700 amp-relative amp-overflow-hidden">
+                             <!-- Nodes -->
+                             <div class="amp-absolute amp-top-1/2 amp-left-4 amp-w-8 amp-h-8 amp-bg-orange-500 amp-rounded amp-flex amp-items-center amp-justify-center amp-text-white text-xs amp--translate-y-1/2 amp-z-10">⚡</div>
+                             <div class="amp-absolute amp-top-1/2 amp-left-1/3 amp-w-8 amp-h-8 amp-bg-purple-500 amp-rounded amp-flex amp-items-center amp-justify-center amp-text-white text-xs amp--translate-y-1/2 amp-z-10">🤖</div>
+                             <div class="amp-absolute amp-top-1/2 amp-right-4 amp-w-8 amp-h-8 amp-bg-green-500 amp-rounded amp-flex amp-items-center amp-justify-center amp-text-white text-xs amp--translate-y-1/2 amp-z-10">✅</div>
+
+                             <!-- Connecting Lines -->
+                             <div class="amp-absolute amp-top-1/2 amp-left-4 amp-w-full amp-h-0.5 amp-bg-gray-600 amp--translate-y-1/2"></div>
+
+                             <!-- Data Packet Animation -->
+                             <div class="amp-absolute amp-top-1/2 amp-left-4 amp-w-2 amp-h-2 amp-bg-teal amp-rounded-full amp--translate-y-1/2 amp-shadow-[0_0_10px_#28CCCD] amp-animate-pulse" style="animation: movePacket 2s infinite linear;"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: INDUSTRY SOLUTIONS (TABS) -->
+    <section class="amp-relative amp-z-10 amp-py-24 amp-bg-black/40">
+        <div class="amp-max-w-7xl amp-mx-auto amp-px-4">
+            <h2 class="amp-text-center amp-font-sans amp-font-bold amp-text-3xl amp-mb-12">Sector-Specific Intelligence</h2>
+
+            <div class="amp-flex amp-flex-wrap amp-justify-center amp-gap-4 amp-mb-12" id="industry-tabs">
+                <button onclick="switchTab('realestate')" class="tab-btn amp-px-6 amp-py-2 amp-rounded-full amp-border amp-border-teal/30 amp-text-teal hover:amp-bg-teal hover:amp-text-navy amp-transition-colors active">Real Estate</button>
+                <button onclick="switchTab('ecommerce')" class="tab-btn amp-px-6 amp-py-2 amp-rounded-full amp-border amp-border-gray-700 amp-text-gray-400 hover:amp-border-teal hover:amp-text-white amp-transition-colors">E-commerce</button>
+                <button onclick="switchTab('agency')" class="tab-btn amp-px-6 amp-py-2 amp-rounded-full amp-border amp-border-gray-700 amp-text-gray-400 hover:amp-border-teal hover:amp-text-white amp-transition-colors">Agencies</button>
+                <button onclick="switchTab('local')" class="tab-btn amp-px-6 amp-py-2 amp-rounded-full amp-border amp-border-gray-700 amp-text-gray-400 hover:amp-border-teal hover:amp-text-white amp-transition-colors">Local Services</button>
+            </div>
+
+            <div class="amp-max-w-4xl amp-mx-auto">
+                <!-- Real Estate Tab -->
+                <div id="tab-realestate" class="tab-content active amp-glass amp-rounded-2xl amp-p-8 amp-border-t-4 amp-border-t-teal">
+                    <h3 class="amp-font-bold amp-text-2xl amp-mb-4">Real Estate: Never Miss a Buyer</h3>
+                    <div class="amp-grid md:amp-grid-cols-2 amp-gap-8">
+                        <div>
+                            <p class="amp-text-gray-400 amp-mb-4">"If you don't call in 5 mins, the lead is dead. Agents are showing houses and can't pick up."</p>
+                            <ul class="amp-space-y-2">
+                                <li class="amp-text-sm amp-text-white">⚡ <span class="amp-font-bold">Solution:</span> Instant Lead Response AI</li>
+                                <li class="amp-text-sm amp-text-white">📈 <span class="amp-font-bold">Impact:</span> +400% Contact Rate</li>
+                            </ul>
+                        </div>
+                        <div class="amp-bg-navy/50 amp-p-4 amp-rounded-lg amp-border amp-border-dashed amp-border-gray-700">
+                            <p class="amp-text-xs amp-text-gray-500 amp-uppercase amp-tracking-widest amp-mb-2">Simulated SMS</p>
+                            <div class="amp-bg-gray-800 amp-p-2 amp-rounded amp-mb-2 amp-w-3/4">Hi! Saw you liked the listing on Main St. Are you looking to buy soon?</div>
+                            <div class="amp-bg-teal/20 amp-text-teal amp-p-2 amp-rounded amp-self-end amp-ml-auto amp-w-3/4 amp-text-right">Yes, looking for 3 beds.</div>
+                            <div class="amp-bg-gray-800 amp-p-2 amp-rounded amp-mt-2 amp-w-3/4">Great! I have a slot at 2pm tomorrow. Want to see it?</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ecommerce Tab -->
+                <div id="tab-ecommerce" class="tab-content amp-glass amp-rounded-2xl amp-p-8 amp-border-t-4 amp-border-t-purple">
+                    <h3 class="amp-font-bold amp-text-2xl amp-mb-4">E-commerce: Cart Recovery & Scale</h3>
+                    <div class="amp-grid md:amp-grid-cols-2 amp-gap-8">
+                        <div>
+                            <p class="amp-text-gray-400 amp-mb-4">"70% of carts are abandoned. Manual follow-up is inconsistent and too slow."</p>
+                            <ul class="amp-space-y-2">
+                                <li class="amp-text-sm amp-text-white">⚡ <span class="amp-font-bold">Solution:</span> Smart Cart Recovery Bot</li>
+                                <li class="amp-text-sm amp-text-white">📈 <span class="amp-font-bold">Impact:</span> +17% Direct Revenue Lift</li>
+                            </ul>
+                        </div>
+                        <div class="amp-bg-navy/50 amp-p-4 amp-rounded-lg amp-border amp-border-dashed amp-border-gray-700">
+                            <p class="amp-text-xs amp-text-gray-500 amp-uppercase amp-tracking-widest amp-mb-2">Automated Support</p>
+                            <div class="amp-bg-gray-800 amp-p-2 amp-rounded amp-mb-2 amp-w-3/4">Where is my order #1234?</div>
+                            <div class="amp-bg-purple/20 amp-text-purple amp-p-2 amp-rounded amp-mt-2 amp-w-full">Checked! It's out for delivery today via FedEx. Tracking: #998877.</div>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Agency Tab -->
+                <div id="tab-agency" class="tab-content amp-glass amp-rounded-2xl amp-p-8 amp-border-t-4 amp-border-t-orange">
+                    <h3 class="amp-font-bold amp-text-2xl amp-mb-4">Agencies: Content at Scale</h3>
+                    <div class="amp-grid md:amp-grid-cols-2 amp-gap-8">
+                        <div>
+                            <p class="amp-text-gray-400 amp-mb-4">"One blog post takes 4 hours. You need 5 per week to stay relevant."</p>
+                            <ul class="amp-space-y-2">
+                                <li class="amp-text-sm amp-text-white">⚡ <span class="amp-font-bold">Solution:</span> AI Voice Cloning Engine</li>
+                                <li class="amp-text-sm amp-text-white">📈 <span class="amp-font-bold">Impact:</span> 1 Post → 15 Assets (LinkedIn, Twitter, Email)</li>
+                            </ul>
+                        </div>
+                        <div class="amp-bg-navy/50 amp-p-4 amp-rounded-lg amp-border amp-border-dashed amp-border-gray-700">
+                            <p class="amp-text-xs amp-text-gray-500 amp-uppercase amp-tracking-widest amp-mb-2">Content Pipeline</p>
+                            <div class="amp-h-2 amp-bg-gray-700 amp-rounded-full amp-mb-2"><div class="amp-h-full amp-bg-orange-500 amp-rounded-full" style="width: 100%"></div></div>
+                            <p class="amp-text-xs amp-text-right amp-text-orange-500">Drafting: 100%</p>
+                            <div class="amp-h-2 amp-bg-gray-700 amp-rounded-full amp-mb-2"><div class="amp-h-full amp-bg-orange-500 amp-rounded-full" style="width: 80%"></div></div>
+                            <p class="amp-text-xs amp-text-right amp-text-orange-500">SEO Check: 80%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Local Tab -->
+                <div id="tab-local" class="tab-content amp-glass amp-rounded-2xl amp-p-8 amp-border-t-4 amp-border-t-blue">
+                    <h3 class="amp-font-bold amp-text-2xl amp-mb-4">Local Services: Review Automation</h3>
+                    <div class="amp-grid md:amp-grid-cols-2 amp-gap-8">
+                        <div>
+                            <p class="amp-text-gray-400 amp-mb-4">"Being 500 meters away but losing to a competitor with more reviews."</p>
+                            <ul class="amp-space-y-2">
+                                <li class="amp-text-sm amp-text-white">⚡ <span class="amp-font-bold">Solution:</span> Review Loop Automator</li>
+                                <li class="amp-text-sm amp-text-white">📈 <span class="amp-font-bold">Impact:</span> 4.9 Star Reputation on Auto-Pilot</li>
+                            </ul>
+                        </div>
+                         <div class="amp-bg-navy/50 amp-p-4 amp-rounded-lg amp-border amp-border-dashed amp-border-gray-700 flex amp-items-center amp-justify-center">
+                            <div class="amp-text-center">
+                                <span class="material-symbols-outlined amp-text-yellow-400 amp-text-4xl">star</span>
+                                <span class="material-symbols-outlined amp-text-yellow-400 amp-text-4xl">star</span>
+                                <span class="material-symbols-outlined amp-text-yellow-400 amp-text-4xl">star</span>
+                                <span class="material-symbols-outlined amp-text-yellow-400 amp-text-4xl">star</span>
+                                <span class="material-symbols-outlined amp-text-yellow-400 amp-text-4xl">star</span>
+                                <p class="amp-font-bold amp-text-white amp-mt-2">Google Map Pack #1</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: DEEP DIVE GEO / SEO -->
+    <section class="amp-relative amp-z-10 amp-py-24 amp-bg-gradient-to-b amp-from-navy amp-to-black">
+        <div class="amp-max-w-5xl amp-mx-auto amp-px-4 amp-text-center">
+             <span class="amp-text-purple amp-font-mono amp-text-sm amp-tracking-widest amp-uppercase">The New SEO Reality</span>
+             <h2 class="amp-font-sans amp-font-bold amp-text-4xl md:amp-text-5xl amp-mt-4 amp-mb-8">Invisibility is a Choice.</h2>
+             <p class="amp-text-gray-400 amp-text-lg amp-mb-12 amp-max-w-3xl amp-mx-auto">
+                 Traditional SEO is dying. AI Answer Engines (ChatGPT, Gemini, Perplexity) are the new gatekeepers.
+                 Our <span class="amp-text-white amp-font-bold">Entity-First Technical SEO</span> strategy ensures your brand is understood by the machines that matter.
+             </p>
+
+             <div class="amp-grid md:amp-grid-cols-3 amp-gap-6">
+                 <div class="amp-p-6 amp-border amp-border-gray-800 amp-rounded-xl hover:amp-border-purple/50 amp-transition-colors">
+                     <span class="material-symbols-outlined amp-text-purple amp-text-4xl amp-mb-4">schema</span>
+                     <h4 class="amp-font-bold amp-text-white amp-mb-2">Schema Optimization</h4>
+                     <p class="amp-text-sm amp-text-gray-500">Structured data that tells AI exactly who you are and what you sell.</p>
+                 </div>
+                 <div class="amp-p-6 amp-border amp-border-gray-800 amp-rounded-xl hover:amp-border-purple/50 amp-transition-colors">
+                     <span class="material-symbols-outlined amp-text-purple amp-text-4xl amp-mb-4">library_books</span>
+                     <h4 class="amp-font-bold amp-text-white amp-mb-2">Topical Authority</h4>
+                     <p class="amp-text-sm amp-text-gray-500">Deep content clusters that establish you as the primary source.</p>
+                 </div>
+                 <div class="amp-p-6 amp-border amp-border-gray-800 amp-rounded-xl hover:amp-border-purple/50 amp-transition-colors">
+                     <span class="material-symbols-outlined amp-text-purple amp-text-4xl amp-mb-4">rocket_launch</span>
+                     <h4 class="amp-font-bold amp-text-white amp-mb-2">Core Web Vitals</h4>
+                     <p class="amp-text-sm amp-text-gray-500">Technical speed optimizations for sub-second loading times.</p>
+                 </div>
+             </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: FOOTER CTA -->
+    <section class="amp-relative amp-z-10 amp-py-20 amp-text-center">
+        <div class="amp-inline-block amp-mb-6 amp-p-1 amp-rounded-full amp-bg-gradient-to-r amp-from-teal amp-to-purple">
+            <div class="amp-bg-navy amp-rounded-full amp-px-8 amp-py-4">
+                <h2 class="amp-font-bold amp-text-2xl amp-text-white">Ready to Deploy Your Digital Workforce?</h2>
+            </div>
+        </div>
+        <div class="amp-flex amp-justify-center amp-gap-4 amp-mt-8">
+            <a href="#contact" class="amp-px-8 amp-py-4 amp-bg-teal amp-text-navy amp-font-bold amp-rounded-xl hover:amp-bg-mint amp-transition-colors amp-shadow-[0_0_20px_rgba(40,204,205,0.3)]">
+                Book Your AI Audit
+            </a>
         </div>
     </section>
 
@@ -573,90 +651,39 @@
 
     /*
     =========================================
-    TOOL 1: AI SIMULATOR LOGIC
+    TAB SWITCHER LOGIC
     =========================================
     */
-    window.runSimulation = function() {
-        const stageInput = document.getElementById('sim-stage-input');
-        const stageProcess = document.getElementById('sim-stage-process');
-        const stageResult = document.getElementById('sim-stage-result');
-        const revenue = document.getElementById('sim-revenue').value || 50000;
-        const progress = document.getElementById('sim-progress');
-        const logText = document.getElementById('sim-log-text');
+    window.switchTab = function(tabId) {
+        // Hide all contents
+        const contents = document.querySelectorAll('.tab-content');
+        contents.forEach(c => c.classList.remove('active'));
 
-        // Switch Stages
-        stageInput.classList.add('amp-hidden');
-        stageProcess.classList.remove('amp-hidden');
+        // Deactivate all buttons
+        const buttons = document.querySelectorAll('.tab-btn');
+        buttons.forEach(b => {
+            b.classList.remove('active', 'amp-text-teal', 'amp-border-teal');
+            b.classList.add('amp-text-gray-400', 'amp-border-gray-700');
+        });
 
-        // Simulation Loop
-        let width = 0;
-        const logs = [
-            "Analyzing workflow bottlenecks...",
-            "Deploying Agent: Lead Qualifier...",
-            "Optimizing CRM data flow...",
-            "Deploying Agent: Content Scaler...",
-            "Calculating efficiency gains...",
-            "Finalizing projection..."
-        ];
+        // Activate selected
+        document.getElementById('tab-' + tabId).classList.add('active');
 
-        let logIndex = 0;
-        const interval = setInterval(() => {
-            width += 2; // Speed
-            progress.style.width = width + '%';
-
-            if (width % 20 === 0 && logIndex < logs.length) {
-                logText.innerText = logs[logIndex];
-                logIndex++;
-            }
-
-            if (width >= 100) {
-                clearInterval(interval);
-                finishSimulation(revenue);
-            }
-        }, 50);
+        // Activate button style
+        const activeBtn = event.currentTarget;
+        activeBtn.classList.add('active', 'amp-text-teal', 'amp-border-teal');
+        activeBtn.classList.remove('amp-text-gray-400', 'amp-border-gray-700');
     }
 
-    function finishSimulation(revenue) {
-        const stageProcess = document.getElementById('sim-stage-process');
-        const stageResult = document.getElementById('sim-stage-result');
-        const finalAmount = document.getElementById('sim-final-amount');
-
-        // Calculate Fake Projection (Revenue * 12 * 1.4 multiplier)
-        const projected = (parseInt(revenue) * 12 * 0.45).toLocaleString(); // 45% profit margin logic
-        finalAmount.innerText = '$' + projected;
-
-        setTimeout(() => {
-            stageProcess.classList.add('amp-hidden');
-            stageResult.classList.remove('amp-hidden');
-        }, 500);
-    }
-
-    /*
-    =========================================
-    TOOL 2: COMPETITOR SCANNER
-    =========================================
-    */
-    window.runScan = function() {
-        const input = document.getElementById('scan-url');
-        const btn = input.nextElementSibling;
-        const result = document.getElementById('scan-result');
-
-        if (!input.value) {
-            alert("Please enter a URL");
-            return;
+    // Keyframes for packet movement
+    const styleSheet = document.createElement("style");
+    styleSheet.innerText = `
+        @keyframes movePacket {
+            0% { left: 5%; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { left: 95%; opacity: 0; }
         }
-
-        // Fake Loading State
-        const originalText = btn.innerText;
-        btn.innerText = "Scanning...";
-        btn.disabled = true;
-        btn.classList.add('amp-opacity-70');
-
-        setTimeout(() => {
-            btn.innerText = originalText;
-            btn.disabled = false;
-            btn.classList.remove('amp-opacity-70');
-            result.classList.remove('amp-hidden');
-        }, 2000);
-    }
+    `;
+    document.head.appendChild(styleSheet);
 </script>

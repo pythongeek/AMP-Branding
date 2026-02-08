@@ -1,76 +1,61 @@
-# Design & Copywriting Plan
+# Homepage V3 Design & Copy Plan: "The AI-Native Infrastructure"
 
-## 1. Homepage Structure & Copy Outline
+**Goal:** Create a comprehensive, visually stunning "Tech-Alive" homepage that details all services (GEO, SEO, Technical SEO, AI Agents, n8n) without specific lead-gen tools (Simulator/Scanner).
 
-### **Header (Sticky)**
-*   **Logo**: "Agentic Marketing Pro" + Icon
-*   **Nav**: Solutions, Industries, Calculator, Case Studies
-*   **CTA**: "Book Audit" (Teal Button)
+**Theme:** "The Intelligence Layer" - Positioning AI not just as a tool, but as the fundamental infrastructure of modern business.
 
-### **Hero Section (Dark Theme)**
-*   **Headline**: "Scale Your Business with Intelligent **AI Agents**"
-*   **Subhead**: "Transform manual workflows into profit. We build custom AI automation systems that work 24/7 so you don't have to."
-*   **Visual**: Interactive Bubble Cloud (Physics-based Niche Explorer)
-*   **CTA Primary**: "Calculate ROI"
-*   **CTA Secondary**: "Explore Solutions"
+## 1. Hero Section: "System Online"
+*   **Visual:** Interactive Particle Neural Network (Existing V2).
+*   **Headline:** "We Build the Intelligence Layer of Your Business."
+*   **Subhead:** "Stop competing on manual labor. Deploy autonomous AI agents that rewrite the rules of industry profit margins."
+*   **CTA:** "View The Architecture" (Scrolls to Services).
 
-### **Problem Section: "The Manual Trap" (Light Theme)**
-*   **Headline**: "Stop Drowning in Repetitive Tasks"
-*   **Body**: "Your team is burning out on data entry, lead qualification, and reporting. Meanwhile, your competitors are automating."
-*   **Visual**: Comparison chart (Manual Hours vs. Automated Speed)
+## 2. The Thesis: "The AI-Native Profit Margin"
+*   **Visual:** Interactive Bar Chart (Existing V2 - "Legacy vs AI Native").
+*   **Copy:** Explain how decoupling revenue from headcount leads to 60%+ margins.
 
-### **Solution Section: "Meet Your Digital Workforce" (Dark Cards)**
-*   **Concept**: "The Clones" - AI agents replacing specific roles.
-*   **Card 1**: **The AI Marketer** - "Drafts content, schedules posts, monitors trends."
-*   **Card 2**: **The AI Sales Rep** - "Qualifies leads instantly, books meetings 24/7."
-*   **Card 3**: **The AI Support Agent** - "Resolves 80% of tickets without human intervention."
-*   **Micro-copy**: "Click to see capabilities"
+## 3. Core Technology: "The Neural Nervous System (n8n)"
+*   **Visual:** A stylized, animated n8n workflow canvas. Nodes pulsing with data packets.
+*   **Concept:** "Chaos Tamed."
+*   **Copy:** "We don't just 'use AI'. We engineer intelligent workflows using n8n that connect your fragmented apps (CRM, Email, Slack, Stripe) into a single, self-healing organism."
+*   **Key Node Types:**
+    *   *Triggers:* Webhooks, Schedules.
+    *   *Processors:* GPT-4, Claude Opus (The Brains).
+    *   *Actions:* Database writes, API calls.
 
-### **Interactive Tool 1: ROI Calculator (Teal Gradient)**
-*   **Headline**: "How Much is Manual Work Costing You?"
-*   **Inputs**: Number of Employees, Hourly Rate, Hours Spent on Manual Tasks.
-*   **Output**: Annual Savings ($), Hours Saved.
-*   **CTA**: "Get Your Custom Plan"
+## 4. The Digital Workforce (AI Agents / "The Clones")
+*   **Visual:** Holographic 3D Tilt Cards (Glassmorphism).
+*   **Structure:** Grid of 4 Core Agents.
+    1.  **The Growth Engine (GEO & SEO):**
+        *   *Focus:* "Generative Engine Optimization".
+        *   *Copy:* "Dominate AI Search (ChatGPT, Perplexity). We structure your data so AI cites YOU as the authority."
+    2.  **The Sales Clone:**
+        *   *Focus:* 24/7 Lead Response.
+        *   *Copy:* "Responds to leads in <45s. Qualifies via SMS/Chat. Books meetings on your calendar."
+    3.  **The Ops Architect:**
+        *   *Focus:* Admin & Reporting.
+        *   *Copy:* "Automates invoicing, onboarding, and reporting. Zero data entry."
+    4.  **The Analyst:**
+        *   *Focus:* Business Intelligence.
+        *   *Copy:* "Predicts trends. Monitors ad spend. Alerts you to ROI drops instantly."
 
-### **Industry Deep Dive (Grid Layout)**
-*   **Headline**: "Tailored for Your Industry"
-*   **Industries**: Real Estate, E-commerce, Agencies, News Publishing.
-*   **Content**: Specific pain points and AI solutions for each.
+## 5. Industry Solutions (Sector-Specific Intelligence)
+*   **Visual:** Interactive "Select Your Industry" Tabs (Neon borders).
+*   **Content:**
+    *   **Real Estate:** "Lead Ghosting Solved. Automated Follow-ups."
+    *   **E-commerce:** "Cart Recovery & Dynamic Pricing."
+    *   **Agencies:** "Client Reporting & Content Scaling."
+    *   **Local Services:** "Review Automation & Missed Call Text-Back."
 
-### **Interactive Tool 2: Decision Quiz (Wizard Style)**
-*   **Headline**: "Is Your Business Ready for AI?"
-*   **Questions**: "Current workload?", "Process documentation?", "Budget?".
-*   **Result**: "Ready for Pilot", "Not Ready", "Scale Immediately".
+## 6. Deep Dive: GEO & Technical SEO
+*   **Visual:** "Matrix" style code rain or data stream.
+*   **Headline:** "Invisibility is a Choice."
+*   **Copy:** "Traditional SEO is dying. AI Answer Engines are the new gatekeepers. Our 'Entity-First' technical SEO strategy ensures your brand is understood by the machines that matter."
+*   **Key Pillars:**
+    *   Schema Markup Optimization.
+    *   Entity Relationship Modeling.
+    *   Programmatic SEO.
 
-### **Social Proof & Authority (Light Theme)**
-*   **Headline**: "Trusted by Forward-Thinking Brands"
-*   **Testimonials**: Quote from "Spark Digital" (Case Study).
-*   **Logos**: Partner logos (OpenAI, Zapier, n8n).
-
-### **Footer (Dark Navy)**
-*   **Links**: Services, About, Contact, Privacy.
-*   **Newsletter**: "Get weekly automation tips."
-*   **Copyright**: "© 2025 Agentic Marketing Pro".
-
-## 2. Visual Design Specs
-
-### **Color Palette**
-*   **Primary**: `#28CCCD` (Teal) - CTAs, Highlights
-*   **Secondary**: `#353B5B` (Navy) - Backgrounds, Text
-*   **Accent**: `#6AFADF` (Mint) - Gradients, Glows
-*   **Text**: `#F7F9FA` (Light on Dark), `#353B5B` (Dark on Light)
-
-### **Typography**
-*   **Headings**: `Mona Sans` (Modern, geometric, bold)
-*   **Body**: `Satoshi` (Clean, legible)
-*   **Data/Tech**: `Space Grotesk` (Monospaced feel for numbers)
-
-### **Effects**
-*   **Glassmorphism**: `backdrop-filter: blur(10px)` for cards on dark backgrounds.
-*   **Gradients**: `linear-gradient(135deg, #28CCCD, #6AFADF)` for buttons.
-*   **Animations**: Fade-in on scroll, hover lift on cards.
-
-## 3. Technical Implementation
-*   **Framework**: HTML5 + Tailwind CSS (CDN).
-*   **Interactivity**: Vanilla JavaScript (adapted from `page-ai-automation.js`).
-*   **Icons**: Material Symbols Outlined (Google Fonts).
+## 7. Footer / CTA
+*   **Visual:** Simple, clean, neon-accented.
+*   **CTA:** "Deploy Your Agents. Book the Audit."
