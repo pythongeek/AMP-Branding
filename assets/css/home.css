@@ -1,0 +1,165 @@
+/* Custom Styles for Agentic Marketing Pro Homepage */
+
+/* Smooth Scroll Behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.glass-light {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Text Gradients */
+.text-gradient {
+    background: linear-gradient(135deg, #28CCCD, #6AFADF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Animations */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 20px rgba(40, 204, 205, 0.2); }
+    50% { box-shadow: 0 0 40px rgba(40, 204, 205, 0.5); }
+}
+
+.glow-effect {
+    animation: pulse-glow 3s infinite;
+}
+
+/* Reveal on Scroll */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+
+.reveal-up.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Interactive Cards */
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Bubble Universe (Physics Simulation Container) */
+#bubble-universe {
+    perspective: 1000px;
+    overflow: hidden;
+}
+
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+    /* Glassmorphism for bubbles */
+    background: radial-gradient(120% 120% at 50% 50%, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.01) 100%);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.bubble:hover {
+    transform: scale(1.1) !important; /* Scale on hover, physics engine handles position */
+    z-index: 100;
+    box-shadow: 0 0 30px rgba(40, 204, 205, 0.4);
+    border-color: #28CCCD;
+}
+
+/* Range Input Customization */
+input[type=range] {
+    -webkit-appearance: none;
+    background: transparent;
+}
+
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 24px;
+    width: 24px;
+    border-radius: 50%;
+    background: #28CCCD;
+    cursor: pointer;
+    margin-top: -10px;
+    box-shadow: 0 0 10px rgba(40, 204, 205, 0.5);
+    transition: transform 0.1s;
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    background: #E5E7EB;
+    border-radius: 2px;
+}
+
+/* Quiz Styles */
+.quiz-option {
+    border: 2px solid transparent;
+    transition: all 0.2s;
+}
+
+.quiz-option:hover {
+    border-color: #28CCCD;
+    background: rgba(40, 204, 205, 0.05);
+}
+
+.quiz-option.selected {
+    border-color: #28CCCD;
+    background: rgba(40, 204, 205, 0.1);
+}
+
+/* Modal Transitions */
+#clone-modal, #niche-modal {
+    transition: opacity 0.3s ease;
+}
+
+#clone-modal.hidden, #niche-modal.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#clone-modal:not(.hidden), #niche-modal:not(.hidden) {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* FAQ Accordion */
+.faq-answer {
+    transition: max-height 0.3s ease-out;
+}
