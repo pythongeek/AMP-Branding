@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "Mona Sans";
+  src: url("MonaSans-ExtraBold.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("PlusJakartaSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("SpaceGrotesk-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+

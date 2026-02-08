@@ -1,0 +1,111 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "settings": {
+        "appearanceTools": true,
+        "color": {
+            "defaultPalette": false,
+            "palette": [
+                {
+                    "slug": "teal-bright",
+                    "color": "#28CCCD",
+                    "name": "Teal Bright"
+                },
+                {
+                    "slug": "aqua-light",
+                    "color": "#3CDECF",
+                    "name": "Aqua Light"
+                },
+                {
+                    "slug": "navy-charcoal",
+                    "color": "#353B5B",
+                    "name": "Navy Charcoal"
+                },
+                {
+                    "slug": "dark-bg",
+                    "color": "#0B0F19",
+                    "name": "Deep Space Navy"
+                },
+                {
+                    "slug": "white",
+                    "color": "#FFFFFF",
+                    "name": "White"
+                },
+                {
+                    "slug": "slate-blue",
+                    "color": "#525C75",
+                    "name": "Slate Blue"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "brand-glow",
+                    "gradient": "linear-gradient(135deg, #28CCCD 0%, #6AFADF 100%)",
+                    "name": "Agentic Glow"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "\"Mona Sans\", sans-serif",
+                    "name": "Mona Sans",
+                    "slug": "mona-sans"
+                },
+                {
+                    "fontFamily": "\"Satoshi\", sans-serif",
+                    "name": "Satoshi",
+                    "slug": "satoshi"
+                },
+                {
+                    "fontFamily": "\"Space Grotesk\", monospace",
+                    "name": "Space Grotesk",
+                    "slug": "space-grotesk"
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "1200px",
+            "wideSize": "1440px"
+        }
+    },
+    "styles": {
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--satoshi)",
+            "fontSize": "1.1rem",
+            "lineHeight": "1.6"
+        },
+        "elements": {
+            "h1": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--mona-sans)",
+                    "fontWeight": "800",
+                    "lineHeight": "1.1",
+                    "letterSpacing": "-0.02em"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--mona-sans)",
+                    "fontWeight": "800",
+                    "letterSpacing": "-0.01em"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--mona-sans)",
+                    "fontWeight": "700"
+                }
+            },
+            "button": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--mona-sans)",
+                    "fontWeight": "700"
+                },
+                "border": {
+                    "radius": "8px"
+                }
+            }
+        }
+    }
+}

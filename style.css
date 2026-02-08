@@ -1,0 +1,112 @@
+/*
+Theme Name: Agentic Pro Child
+Template: twentytwentyfour
+Version: 1.2
+Description: Optimized child theme for high-performance landing pages
+*/
+
+/* ========================================
+   1. FONT DEFINITIONS (Optimized with swap)
+   ======================================== */
+
+/* Mona Sans (Headings) */
+@font-face {
+    font-family: 'Mona Sans';
+    src: url('fonts/MonaSans-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mona Sans';
+    src: url('fonts/MonaSans-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mona Sans';
+    src: url('fonts/MonaSans-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* Space Grotesk (Data & Tech Specs) */
+@font-face {
+    font-family: 'Space Grotesk';
+    src: url('fonts/SpaceGrotesk-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Space Grotesk';
+    src: url('fonts/SpaceGrotesk-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ========================================
+   2. ADVANCED BACKGROUND TECHNOLOGY
+   ======================================== */
+
+body {
+    background-color: #0B0F19;
+    color: #ffffff;
+    /* CSS BACKGROUND TECH: Futuristic "Glow" effect */
+    background-image:
+        /* Layer 1: Subtle Grid Mesh */
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        /* Layer 2: Top-Left Teal Glow */
+        radial-gradient(circle at 15% 0%, rgba(40, 204, 205, 0.12) 0%, transparent 50%),
+        /* Layer 3: Bottom-Right Deep Blue Glow */
+        radial-gradient(circle at 85% 100%, rgba(53, 59, 91, 0.25) 0%, transparent 50%);
+    background-size:
+        40px 40px,
+        40px 40px,
+        100% 100%,
+        100% 100%;
+    background-attachment: fixed;
+    background-position: center top;
+}
+
+/* ========================================
+   3. GLASSMORPHISM UTILITIES
+   ======================================== */
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: #28CCCD;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 40px -10px rgba(40, 204, 205, 0.15);
+}
+
+.glass-panel {
+    background: rgba(21, 30, 50, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+/* ========================================
+   END OF STYLESHEET
+   ======================================== */
